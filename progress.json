@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:50:06.684Z",
+  "generated_at": "2026-12-26T17:50:27.535Z",
   "items": {
     "problem:902": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-26T17:50:04.995Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:28": {
+      "kind": "problem",
+      "id": "28",
+      "title": "SVD of a 2x2 Matrix",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/28",
+      "path": "problems/0028-svd-of-a-2x2-matrix",
+      "first_solved_at": "2026-12-26T17:50:26.717Z",
+      "last_pushed_at": "2026-12-26T17:50:26.717Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
