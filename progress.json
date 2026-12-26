@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:48:42.973Z",
+  "generated_at": "2026-12-26T17:49:04.018Z",
   "items": {
     "problem:902": {
       "kind": "problem",
@@ -104,6 +104,19 @@
       "last_pushed_at": "2026-12-26T17:48:41.864Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:172": {
+      "kind": "problem",
+      "id": "172",
+      "title": "Muon Optimizer Update with Newton-Schulz Iteration",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/172",
+      "path": "problems/0172-muon-optimizer-update-with-newton-schulz-iteration",
+      "first_solved_at": "2026-12-26T17:49:03.216Z",
+      "last_pushed_at": "2026-12-26T17:49:03.216Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
