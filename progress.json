@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:42:05.269Z",
+  "generated_at": "2026-12-26T17:43:13.131Z",
   "items": {
     "problem:902": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-26T17:42:00.051Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:2445": {
+      "kind": "problem",
+      "id": "2445",
+      "title": "Backpropagate Through the Batch Normalizing Transform",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2445",
+      "path": "problems/2445-backpropagate-through-the-batch-normalizing-transform",
+      "first_solved_at": "2026-12-26T17:43:12.292Z",
+      "last_pushed_at": "2026-12-26T17:43:12.292Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
